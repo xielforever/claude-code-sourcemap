@@ -1,0 +1,10 @@
+server:
+  port: "8080"
+  mode: "debug"
+
+database:
+  dsn: "oneit.db"
+
+jwt:
+  secret: "change-this-secret-in-production"
+  expiry_hour: 24
