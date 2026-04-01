@@ -1,0 +1,48 @@
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# Go vendor
+vendor/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backend binaries
+backend/bin/
+backend/*.exe
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Config files (keep example)
+backend/config/config.yaml
